@@ -233,6 +233,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
@@ -284,6 +285,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3498-reverse-degree-of-a-string](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -640,6 +642,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Combinatorics
 |  |
 | ------- |
