@@ -72,6 +72,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2213-longest-substring-of-one-repeating-character) |
+| [2256-minimum-average-difference](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -427,6 +428,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1872-stone-game-viii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1872-stone-game-viii) |
 | [1991-find-the-middle-index-in-array](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/shankar9341-oss/Complete-DSA/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3904-smallest-stable-index-ii) |
 ## Enumeration
