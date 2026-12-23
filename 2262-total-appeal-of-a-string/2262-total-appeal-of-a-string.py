@@ -6,5 +6,4 @@ class Solution:
             c = ord(s[i]) - ord("a")
             res += (i - l[c]) * (len(s) - i)
             l[c] = i
-
         return res
