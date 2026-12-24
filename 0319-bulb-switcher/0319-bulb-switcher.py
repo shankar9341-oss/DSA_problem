@@ -1,6 +1,6 @@
 class Solution:
     def bulbSwitch(self, n: int) -> int:
-        count = 0
-        while (count + 1) *  (count + 1) <= n:
-            count += 1
-        return count
+        res = 0
+        while (res + 1) *  (res + 1) <= n:
+            res += 1
+        return res
