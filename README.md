@@ -350,6 +350,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0633-sum-of-square-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0836-rectangle-overlap) |
 | [1201-ugly-number-iii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -412,6 +413,7 @@
 | [0136-single-number](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1386-cinema-seat-allocation) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/shankar9341-oss/Complete-DSA/tree/master/3568-minimum-moves-to-clean-the-classroom) |
@@ -709,6 +711,7 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1992-find-all-groups-of-farmland) |
@@ -731,6 +734,7 @@
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1096-brace-expansion-ii) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/shankar9341-oss/Complete-DSA/tree/master/1267-count-servers-that-communicate) |
